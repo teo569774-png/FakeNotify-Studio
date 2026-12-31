@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FakeNotify Studio</string>
+    <string name="channel_name">Custom notifications</string>
+    <string name="channel_desc">Notifications you create in FakeNotify Studio</string>
+</resources>
